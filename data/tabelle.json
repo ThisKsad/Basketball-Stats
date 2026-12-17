@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T19:00:00+00:00",
+ "stand": "2026-12-17T20:47:52+00:00",
  "ligaId": 54604,
  "liga": "Bezirksliga 01 Herren (BeL01H)",
  "tabelle": [
@@ -23,8 +23,8 @@
    "s": 7,
    "n": 2,
    "punkte": 14,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 623,
+   "gegenkoerbe": 513,
    "diff": 110
   },
   {
@@ -35,8 +35,8 @@
    "s": 7,
    "n": 2,
    "punkte": 14,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 627,
+   "gegenkoerbe": 551,
    "diff": 76
   },
   {
@@ -47,8 +47,8 @@
    "s": 7,
    "n": 2,
    "punkte": 14,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 594,
+   "gegenkoerbe": 539,
    "diff": 55
   },
   {
@@ -59,8 +59,8 @@
    "s": 6,
    "n": 4,
    "punkte": 12,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 657,
+   "gegenkoerbe": 599,
    "diff": 58
   },
   {
@@ -71,8 +71,8 @@
    "s": 6,
    "n": 4,
    "punkte": 12,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 672,
+   "gegenkoerbe": 629,
    "diff": 43
   },
   {
@@ -83,8 +83,8 @@
    "s": 4,
    "n": 5,
    "punkte": 8,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 519,
+   "gegenkoerbe": 541,
    "diff": -22
   },
   {
@@ -95,8 +95,8 @@
    "s": 3,
    "n": 6,
    "punkte": 6,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 504,
+   "gegenkoerbe": 597,
    "diff": -93
   },
   {
@@ -107,8 +107,8 @@
    "s": 3,
    "n": 6,
    "punkte": 6,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 553,
+   "gegenkoerbe": 524,
    "diff": 29
   },
   {
@@ -119,8 +119,8 @@
    "s": 3,
    "n": 7,
    "punkte": 6,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 626,
+   "gegenkoerbe": 660,
    "diff": -34
   },
   {
@@ -131,8 +131,8 @@
    "s": 2,
    "n": 7,
    "punkte": 4,
-   "koerbe": null,
-   "gegenkoerbe": null,
+   "koerbe": 494,
+   "gegenkoerbe": 574,
    "diff": -80
   },
   {
