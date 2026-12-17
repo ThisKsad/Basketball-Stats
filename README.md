@@ -37,6 +37,11 @@ python3 -m http.server 8000   # dann http://localhost:8000
 
 Jeder Push auf `main` veröffentlicht die Seite neu. Bei Pages-Quelle „Deploy from a branch“ macht das GitHub selbst, bei „GitHub Actions“ der Workflow „Daten holen und Seite veröffentlichen“.
 
+## Geplante Claude-Aufgaben
+
+- **Nach jedem Spiel** (3,5 Stunden nach Anpfiff): neuen Spielberichtsbogen aus Gmail einlesen und in `data/boxscores.json` eintragen. Anweisung: `scripts/aufgabe_spielbericht.txt`.
+- **Fr, Sa, So um 23:54**: Spielplan und Tabelle aktualisieren (startet den Workflow) und prüfen, ob Spiele verlegt wurden. Die Aufgaben „nach jedem Spiel“ werden dann auf den neuen Termin geschoben oder neu angelegt.
+
 ## Hinweis
 
 Das Repo und die Seite sind öffentlich. Die Seite ist für Suchmaschinen gesperrt (`noindex`), wer den Link hat, kann sie aber sehen. Nur fürs Team gedacht, die Daten bitte nicht weiterverbreiten.
