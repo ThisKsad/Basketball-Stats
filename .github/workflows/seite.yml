@@ -42,10 +42,27 @@ jobs:
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
+  pruefen:
+    # Wie ist GitHub Pages eingestellt? "workflow" = Quelle "GitHub Actions" (dann veröffentlicht der Job unten),
+    # "legacy" = Quelle "Deploy from a branch" (dann baut GitHub die Seite bei jedem Push selbst), "aus" = Pages nicht an
+    runs-on: ubuntu-latest
+    permissions:
+      pages: read
+    outputs:
+      art: ${{ steps.p.outputs.art }}
+    steps:
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          art=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .build_type 2>/dev/null || echo aus)
+          echo "GitHub Pages: $art"
+          echo "art=$art" >> "$GITHUB_OUTPUT"
+
   seite:
-    needs: daten
-    # bei jedem Push, bei Handstart und wenn der Zeitplan neue Daten gefunden hat
-    if: always() && (github.event_name != 'schedule' || needs.daten.outputs.changed == 'true')
+    needs: [daten, pruefen]
+    # nur bei Quelle "GitHub Actions": bei jedem Push, bei Handstart und wenn der Zeitplan neue Daten gefunden hat
+    if: always() && needs.pruefen.outputs.art == 'workflow' && (github.event_name != 'schedule' || needs.daten.outputs.changed == 'true')
     runs-on: ubuntu-latest
     permissions:
       contents: read

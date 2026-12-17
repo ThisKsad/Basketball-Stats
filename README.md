@@ -35,7 +35,7 @@ python3 -I scripts/import_sheet.py Report-....pdf
 python3 -m http.server 8000   # dann http://localhost:8000
 ```
 
-Jeder Push auf `main` veröffentlicht die Seite neu (Workflow „Daten holen und Seite veröffentlichen“).
+Jeder Push auf `main` veröffentlicht die Seite neu. Bei Pages-Quelle „Deploy from a branch“ macht das GitHub selbst, bei „GitHub Actions“ der Workflow „Daten holen und Seite veröffentlichen“.
 
 ## Hinweis
 
