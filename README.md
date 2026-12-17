@@ -40,7 +40,7 @@ Jeder Push auf `main` veröffentlicht die Seite neu. Bei Pages-Quelle „Deploy 
 ## Geplante Claude-Aufgaben
 
 - **Nach jedem Spiel** (3,5 Stunden nach Anpfiff): neuen Spielberichtsbogen aus Gmail einlesen und in `data/boxscores.json` eintragen. Anweisung: `scripts/aufgabe_spielbericht.txt`.
-- **Fr, Sa, So um 23:54**: Spielplan und Tabelle aktualisieren (startet den Workflow) und prüfen, ob Spiele verlegt wurden. Die Aufgaben „nach jedem Spiel“ werden dann auf den neuen Termin geschoben oder neu angelegt.
+- **Mittwochs um 23:54**: prüft, ob Spiele verlegt wurden oder neu dazukamen. Nur dann werden die Aufgaben „nach jedem Spiel“ auf den neuen Termin geschoben oder neu angelegt. Spielplan und Tabelle selbst aktualisiert der Workflow alle 3 Stunden.
 
 ## Hinweis
 
