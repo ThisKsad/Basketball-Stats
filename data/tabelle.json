@@ -1,0 +1,151 @@
+{
+ "stand": "2026-12-17T19:00:00+00:00",
+ "ligaId": 54604,
+ "liga": "Bezirksliga 01 Herren (BeL01H)",
+ "tabelle": [
+  {
+   "rang": 1,
+   "team": "1. BBC Düren",
+   "teamId": 159507,
+   "spiele": 10,
+   "s": 8,
+   "n": 2,
+   "punkte": 16,
+   "koerbe": 703,
+   "gegenkoerbe": 624,
+   "diff": 79
+  },
+  {
+   "rang": 2,
+   "team": "DJK Frankenberg 2",
+   "teamId": 157593,
+   "spiele": 9,
+   "s": 7,
+   "n": 2,
+   "punkte": 14,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": 110
+  },
+  {
+   "rang": 3,
+   "team": "SG Herzogenrath/Baesweiler 2",
+   "teamId": 168745,
+   "spiele": 9,
+   "s": 7,
+   "n": 2,
+   "punkte": 14,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": 76
+  },
+  {
+   "rang": 4,
+   "team": "Haarener TE 2",
+   "teamId": 157595,
+   "spiele": 9,
+   "s": 7,
+   "n": 2,
+   "punkte": 14,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": 55
+  },
+  {
+   "rang": 5,
+   "team": "SG Herzogenrath/Baesweiler 3",
+   "teamId": 168746,
+   "spiele": 10,
+   "s": 6,
+   "n": 4,
+   "punkte": 12,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": 58
+  },
+  {
+   "rang": 6,
+   "team": "Brander TV Aachen 2",
+   "teamId": 157591,
+   "spiele": 10,
+   "s": 6,
+   "n": 4,
+   "punkte": 12,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": 43
+  },
+  {
+   "rang": 7,
+   "team": "Jülicher TV",
+   "teamId": 251478,
+   "spiele": 9,
+   "s": 4,
+   "n": 5,
+   "punkte": 8,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": -22
+  },
+  {
+   "rang": 8,
+   "team": "Aachener TG 3",
+   "teamId": 162872,
+   "spiele": 9,
+   "s": 3,
+   "n": 6,
+   "punkte": 6,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": -93
+  },
+  {
+   "rang": 9,
+   "team": "Brander TV Aachen",
+   "teamId": 159496,
+   "spiele": 9,
+   "s": 3,
+   "n": 6,
+   "punkte": 6,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": 29
+  },
+  {
+   "rang": 10,
+   "team": "Aachener TG 2",
+   "teamId": 157588,
+   "spiele": 10,
+   "s": 3,
+   "n": 7,
+   "punkte": 6,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": -34
+  },
+  {
+   "rang": 11,
+   "team": "BG Aachen 3",
+   "teamId": 159108,
+   "spiele": 9,
+   "s": 2,
+   "n": 7,
+   "punkte": 4,
+   "koerbe": null,
+   "gegenkoerbe": null,
+   "diff": -80
+  },
+  {
+   "rang": 12,
+   "team": "Weidener TV",
+   "teamId": 162886,
+   "spiele": 9,
+   "s": 0,
+   "n": 9,
+   "punkte": 0,
+   "koerbe": 491,
+   "gegenkoerbe": 712,
+   "diff": -221
+  }
+ ]
+}

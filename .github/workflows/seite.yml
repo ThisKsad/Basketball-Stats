@@ -1,0 +1,75 @@
+name: Daten holen und Seite veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 */3 * * *"   # alle 3 Stunden (UTC): Spielplan und Tabelle von basketball-bund.net
+  workflow_dispatch:
+
+concurrency:
+  group: seite
+  cancel-in-progress: false
+
+jobs:
+  daten:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Spielplan und Tabelle holen
+        continue-on-error: true
+        run: python3 scripts/update_dbb.py
+
+      - name: Neue Daten ins Repo schreiben
+        id: commit
+        run: |
+          if git diff --quiet -- data; then
+            echo "Keine Änderung."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/spielplan.json data/tabelle.json
+          git commit -m "Spielplan und Tabelle aktualisiert"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  seite:
+    needs: daten
+    # bei jedem Push, bei Handstart und wenn der Zeitplan neue Daten gefunden hat
+    if: always() && (github.event_name != 'schedule' || needs.daten.outputs.changed == 'true')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Seite zusammenstellen
+        run: |
+          mkdir _site
+          cp -r index.html app.js style.css icon.svg data _site/
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Veröffentlichen
+        id: deploy
+        uses: actions/deploy-pages@v4
