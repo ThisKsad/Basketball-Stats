@@ -1,10 +1,22 @@
 {
- "stand": "2026-12-17T20:47:52+00:00",
+ "stand": "2026-12-18T00:44:36+00:00",
  "ligaId": 54604,
  "liga": "Bezirksliga 01 Herren (BeL01H)",
  "tabelle": [
   {
    "rang": 1,
+   "team": "Haarener TE 2",
+   "teamId": 157595,
+   "spiele": 10,
+   "s": 8,
+   "n": 2,
+   "punkte": 16,
+   "koerbe": 647,
+   "gegenkoerbe": 567,
+   "diff": 80
+  },
+  {
+   "rang": 2,
    "team": "1. BBC Düren",
    "teamId": 159507,
    "spiele": 10,
@@ -16,7 +28,7 @@
    "diff": 79
   },
   {
-   "rang": 2,
+   "rang": 3,
    "team": "DJK Frankenberg 2",
    "teamId": 157593,
    "spiele": 9,
@@ -28,28 +40,16 @@
    "diff": 110
   },
   {
-   "rang": 3,
+   "rang": 4,
    "team": "SG Herzogenrath/Baesweiler 2",
    "teamId": 168745,
-   "spiele": 9,
+   "spiele": 10,
    "s": 7,
-   "n": 2,
+   "n": 3,
    "punkte": 14,
-   "koerbe": 627,
-   "gegenkoerbe": 551,
-   "diff": 76
-  },
-  {
-   "rang": 4,
-   "team": "Haarener TE 2",
-   "teamId": 157595,
-   "spiele": 9,
-   "s": 7,
-   "n": 2,
-   "punkte": 14,
-   "koerbe": 594,
-   "gegenkoerbe": 539,
-   "diff": 55
+   "koerbe": 705,
+   "gegenkoerbe": 632,
+   "diff": 73
   },
   {
    "rang": 5,
@@ -89,27 +89,27 @@
   },
   {
    "rang": 8,
-   "team": "Aachener TG 3",
-   "teamId": 162872,
-   "spiele": 9,
-   "s": 3,
+   "team": "Brander TV Aachen",
+   "teamId": 159496,
+   "spiele": 10,
+   "s": 4,
    "n": 6,
-   "punkte": 6,
-   "koerbe": 504,
-   "gegenkoerbe": 597,
-   "diff": -93
+   "punkte": 8,
+   "koerbe": 634,
+   "gegenkoerbe": 602,
+   "diff": 32
   },
   {
    "rang": 9,
-   "team": "Brander TV Aachen",
-   "teamId": 159496,
-   "spiele": 9,
+   "team": "Aachener TG 3",
+   "teamId": 162872,
+   "spiele": 10,
    "s": 3,
-   "n": 6,
+   "n": 7,
    "punkte": 6,
-   "koerbe": 553,
-   "gegenkoerbe": 524,
-   "diff": 29
+   "koerbe": 532,
+   "gegenkoerbe": 650,
+   "diff": -118
   },
   {
    "rang": 10,
