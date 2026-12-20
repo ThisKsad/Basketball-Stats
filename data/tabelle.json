@@ -1,10 +1,22 @@
 {
- "stand": "2026-12-18T00:44:36+00:00",
+ "stand": "2026-12-20T19:23:57+00:00",
  "ligaId": 54604,
  "liga": "Bezirksliga 01 Herren (BeL01H)",
  "tabelle": [
   {
    "rang": 1,
+   "team": "DJK Frankenberg 2",
+   "teamId": 157593,
+   "spiele": 10,
+   "s": 8,
+   "n": 2,
+   "punkte": 16,
+   "koerbe": 697,
+   "gegenkoerbe": 553,
+   "diff": 144
+  },
+  {
+   "rang": 2,
    "team": "Haarener TE 2",
    "teamId": 157595,
    "spiele": 10,
@@ -16,7 +28,7 @@
    "diff": 80
   },
   {
-   "rang": 2,
+   "rang": 3,
    "team": "1. BBC Düren",
    "teamId": 159507,
    "spiele": 10,
@@ -26,18 +38,6 @@
    "koerbe": 703,
    "gegenkoerbe": 624,
    "diff": 79
-  },
-  {
-   "rang": 3,
-   "team": "DJK Frankenberg 2",
-   "teamId": 157593,
-   "spiele": 9,
-   "s": 7,
-   "n": 2,
-   "punkte": 14,
-   "koerbe": 623,
-   "gegenkoerbe": 513,
-   "diff": 110
   },
   {
    "rang": 4,
@@ -79,13 +79,13 @@
    "rang": 7,
    "team": "Jülicher TV",
    "teamId": 251478,
-   "spiele": 9,
-   "s": 4,
+   "spiele": 10,
+   "s": 5,
    "n": 5,
-   "punkte": 8,
-   "koerbe": 519,
-   "gegenkoerbe": 541,
-   "diff": -22
+   "punkte": 10,
+   "koerbe": 575,
+   "gegenkoerbe": 591,
+   "diff": -16
   },
   {
    "rang": 8,
@@ -127,25 +127,25 @@
    "rang": 11,
    "team": "BG Aachen 3",
    "teamId": 159108,
-   "spiele": 9,
+   "spiele": 10,
    "s": 2,
-   "n": 7,
+   "n": 8,
    "punkte": 4,
-   "koerbe": 494,
-   "gegenkoerbe": 574,
-   "diff": -80
+   "koerbe": 534,
+   "gegenkoerbe": 648,
+   "diff": -114
   },
   {
    "rang": 12,
    "team": "Weidener TV",
    "teamId": 162886,
-   "spiele": 9,
+   "spiele": 10,
    "s": 0,
-   "n": 9,
+   "n": 10,
    "punkte": 0,
-   "koerbe": 491,
-   "gegenkoerbe": 712,
-   "diff": -221
+   "koerbe": 541,
+   "gegenkoerbe": 768,
+   "diff": -227
   }
  ]
 }

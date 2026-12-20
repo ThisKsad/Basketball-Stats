@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T19:00:00+00:00",
+ "stand": "2026-12-20T19:23:57+00:00",
  "teamId": 162886,
  "team": "Weidener TV",
  "ligaId": 54604,
@@ -141,7 +141,7 @@
    "heimId": 251478,
    "gast": "Weidener TV",
    "gastId": 162886,
-   "ergebnis": null,
+   "ergebnis": "56:50",
    "bestaetigt": false,
    "abgesagt": false,
    "verzicht": false
