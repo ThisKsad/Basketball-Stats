@@ -24,7 +24,7 @@
 
   // Daten laden und aufbereiten
   async function load() {
-    const get = n => fetch(`data/${n}.json`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(`${n}: ${r.status}`); return r.json(); });
+    const get = n => ((window.DATEN && window.DATEN[n]) || fetch(`data/${n}.json`, { cache: 'no-cache' })).then(r => { if (!r.ok) throw new Error(`${n}: ${r.status}`); return r.json(); });
     const [box, plan, tab] = await Promise.all([get('boxscores'), get('spielplan'), get('tabelle')]);
     const rows = box.zeilen || [];
     const games = (plan.spiele || []).filter(s => !s.abgesagt).map(s => {
